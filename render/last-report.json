@@ -1,28 +1,28 @@
 {
- "renderedAt": "2026-11-21T01:05:51.296Z",
+ "renderedAt": "2026-11-28T01:06:43.631Z",
  "bundles": [
-  "bundles/2026-11-23_week.json"
+  "bundles/2026-11-30_week.json"
  ],
  "posts": [
   {
-   "date": "2026-11-23",
-   "slug": "assessed-value-ratio-69",
+   "date": "2026-11-30",
+   "slug": "mortgage-rate-498",
    "slides": 6,
-   "dir": "posts/2026-11-23_assessed-value-ratio-69",
+   "dir": "posts/2026-11-30_mortgage-rate-498",
    "queued": true
   },
   {
-   "date": "2026-11-25",
-   "slug": "jongno-place-sale",
+   "date": "2026-12-02",
+   "slug": "hanwha-reit-seosomun",
    "slides": 6,
-   "dir": "posts/2026-11-25_jongno-place-sale",
+   "dir": "posts/2026-12-02_hanwha-reit-seosomun",
    "queued": true
   },
   {
-   "date": "2026-11-27",
-   "slug": "winter-house-check",
+   "date": "2026-12-04",
+   "slug": "december-move-in-903",
    "slides": 6,
-   "dir": "posts/2026-11-27_winter-house-check",
+   "dir": "posts/2026-12-04_december-move-in-903",
    "queued": true
   }
  ],
