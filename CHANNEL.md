@@ -77,6 +77,9 @@
   - `seoul_namdaemun-gate-shops_pexels29078509.mp4` '숭례문수입상가' 간판과 숭례문이 함께 보이는 보행로, 가로 5.4초 — '숭례문 앞' 라벨(2026-12-05 추가)
   - `seoul_namdaemun-gate-street_pexels37094305.mp4` 숭례문 정면 앞 보행로·1층 상가, 가로 5.8초(1920×1440) — '숭례문 앞' 라벨. 0~3초에 노인 얼굴이 크게 잡히니 3.5초 이후만(2026-12-05 추가)
   - `office_glass-facade-reflection_pexels8783447.mp4` Pexels 'Pedestal Shot of a Glass Facade'. 유리 커튼월 외벽에 도시가 비치는 클로즈업 공중 촬영, 가로 9.4초(1920×1080) — 촬영 장소 미확인, 오피스 거래 분위기 컷 전용. 장소 라벨 금지, 캡션에 '분위기 영상' 표기. 사람·간판 없음(2026-12-09 추가)
+  - `seoul_gangnam-station-intersection_pexels28314121.mp4` Pexels 제목 'Gangnam Station intersection'. 프레임 확인 결과 고층 건물 위에서 내려다본 강남대로 교차로(버스·차량, 양옆 오피스, 가운데 타워크레인), 고정 촬영, 가로 20초(1280×720) — '강남역 일대' 라벨. 사람은 아주 작게만 보임. 높은 시점이라 한 컷 위주(2026-12-12 추가)
+  - `seoul_myeongdong-street-market_pexels40425242.mp4` Pexels 태그는 '명동'이지만 프레임 확인 결과 노점·잡화 매대가 늘어선 시장형 상가거리(남대문시장 추정, 장소 미확인), 가로 16초(1920×1080, 24MB) — 장소 라벨 금지. 오른쪽 행인 얼굴이 가깝게 잡혀 사용 비권장(2026-12-12 추가)
+  - 6580708로 큰 영상을 받을 땐 source_url에 `https://www.pexels.com/download/video/{ID}/?fps=30.0&h=720&w=1280`을 넣으면 720p로 받아짐(2560 원본이 Unprocessable Entity로 실패할 때 사용, 2026-12-12 확인). 이 주소가 Not Found면 그 해상도가 없는 것
   - 6580708로 받을 때 30초 넘는 1080p 이상 영상(롯데타워 항공 38259257, 청계천 31758112)은 Unprocessable Entity로 실패함
 - 새 클립 추가: Pexels 영상 페이지를 WebFetch로 읽어 `videos.pexels.com/video-files/...mp4` 주소를 찾고 6580708(source_url)로 `assets/videos/`에 저장(이 환경에선 직접 다운로드가 막힘). 20MB 넘는 파일은 실패하니 작은 해상도로. 간판·표지판으로 한국 촬영인지 확인, 얼굴이 크게 잡히는 클립 제외
 - 무료 영상은 분위기 컷으로만. 특정 동네를 다루면서 다른 곳 영상을 그 동네처럼 쓰지 않음. 지도 로드뷰·스트리트뷰 캡처, AI 생성 영상은 쓰지 않음
