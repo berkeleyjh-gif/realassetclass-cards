@@ -1,28 +1,28 @@
 {
- "renderedAt": "2026-12-05T01:08:07.507Z",
+ "renderedAt": "2026-12-12T01:10:40.281Z",
  "bundles": [
-  "bundles/2026-12-07_week.json"
+  "bundles/2026-12-14_week.json"
  ],
  "posts": [
   {
-   "date": "2026-12-07",
-   "slug": "seoul-price-95wk-drop",
+   "date": "2026-12-14",
+   "slug": "banpo124-price-9768",
    "slides": 6,
-   "dir": "posts/2026-12-07_seoul-price-95wk-drop",
+   "dir": "posts/2026-12-14_banpo124-price-9768",
    "queued": true
   },
   {
-   "date": "2026-12-09",
-   "slug": "doosan-efc-8439",
+   "date": "2026-12-16",
+   "slug": "seoul-office-deals-16trn",
    "slides": 6,
-   "dir": "posts/2026-12-09_doosan-efc-8439",
+   "dir": "posts/2026-12-16_seoul-office-deals-16trn",
    "queued": true
   },
   {
-   "date": "2026-12-11",
-   "slug": "rent-tax-credit-1400",
+   "date": "2026-12-18",
+   "slug": "jeonse-loan-1home-2027",
    "slides": 6,
-   "dir": "posts/2026-12-11_rent-tax-credit-1400",
+   "dir": "posts/2026-12-18_jeonse-loan-1home-2027",
    "queued": true
   }
  ],
