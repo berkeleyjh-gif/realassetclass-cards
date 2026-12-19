@@ -1,28 +1,28 @@
 {
- "renderedAt": "2026-12-12T01:10:40.281Z",
+ "renderedAt": "2026-12-19T01:04:22.350Z",
  "bundles": [
-  "bundles/2026-12-14_week.json"
+  "bundles/2026-12-21_week.json"
  ],
  "posts": [
   {
-   "date": "2026-12-14",
-   "slug": "banpo124-price-9768",
+   "date": "2026-12-21",
+   "slug": "standard-price-2027-545",
    "slides": 6,
-   "dir": "posts/2026-12-14_banpo124-price-9768",
+   "dir": "posts/2026-12-21_standard-price-2027-545",
    "queued": true
   },
   {
-   "date": "2026-12-16",
-   "slug": "seoul-office-deals-16trn",
+   "date": "2026-12-23",
+   "slug": "reits-assets-130trn",
    "slides": 6,
-   "dir": "posts/2026-12-16_seoul-office-deals-16trn",
+   "dir": "posts/2026-12-23_reits-assets-130trn",
    "queued": true
   },
   {
-   "date": "2026-12-18",
-   "slug": "jeonse-loan-1home-2027",
+   "date": "2026-12-25",
+   "slug": "jongbu-1home-14eok",
    "slides": 6,
-   "dir": "posts/2026-12-18_jeonse-loan-1home-2027",
+   "dir": "posts/2026-12-25_jongbu-1home-14eok",
    "queued": true
   }
  ],
