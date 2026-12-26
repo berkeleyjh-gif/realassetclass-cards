@@ -1,28 +1,28 @@
 {
- "renderedAt": "2026-12-19T01:04:22.350Z",
+ "renderedAt": "2026-12-26T01:10:07.430Z",
  "bundles": [
-  "bundles/2026-12-21_week.json"
+  "bundles/2026-12-28_week.json"
  ],
  "posts": [
   {
-   "date": "2026-12-21",
-   "slug": "standard-price-2027-545",
+   "date": "2026-12-28",
+   "slug": "seoul-apt-4wk-drop-011",
    "slides": 6,
-   "dir": "posts/2026-12-21_standard-price-2027-545",
+   "dir": "posts/2026-12-28_seoul-apt-4wk-drop-011",
    "queued": true
   },
   {
-   "date": "2026-12-23",
-   "slug": "reits-assets-130trn",
+   "date": "2026-12-30",
+   "slug": "shinhan-pacific-tower-6975",
    "slides": 6,
-   "dir": "posts/2026-12-23_reits-assets-130trn",
+   "dir": "posts/2026-12-30_shinhan-pacific-tower-6975",
    "queued": true
   },
   {
-   "date": "2026-12-25",
-   "slug": "jongbu-1home-14eok",
+   "date": "2027-01-01",
+   "slug": "jan-move-in-465",
    "slides": 6,
-   "dir": "posts/2026-12-25_jongbu-1home-14eok",
+   "dir": "posts/2027-01-01_jan-move-in-465",
    "queued": true
   }
  ],
